@@ -1,0 +1,10 @@
+title       = "jike"
+baseURL     = "https://jike-cli.tamnd.com/"
+description = "Browse Jike (即刻) posts and trending topics from the command line"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/jike-cli"
